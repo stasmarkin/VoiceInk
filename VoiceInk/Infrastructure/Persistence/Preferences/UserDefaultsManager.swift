@@ -7,7 +7,6 @@ extension UserDefaults {
         static let selectedAudioDeviceModelUID = "selectedAudioDeviceModelUID"
         static let prioritizedDevices = "prioritizedDevices"
         static let audioInputChannelsByDeviceUID = "audioInputChannelsByDeviceUID"
-        static let affiliatePromotionDismissed = "VoiceInkAffiliatePromotionDismissed"
     }
 
     var audioInputModeRawValue: String? {
@@ -44,10 +43,4 @@ extension UserDefaults {
             guard let data = try? JSONEncoder().encode(newValue) else { return }
             set(data, forKey: Keys.audioInputChannelsByDeviceUID)
         }
-    }
-
-    var affiliatePromotionDismissed: Bool {
-        get { bool(forKey: Keys.affiliatePromotionDismissed) }
-        set { setValue(newValue, forKey: Keys.affiliatePromotionDismissed) }
-    }
-}
+    }}

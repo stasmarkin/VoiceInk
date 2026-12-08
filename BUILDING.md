@@ -9,7 +9,7 @@
 ## Local Build
 
 ```bash
-git clone https://github.com/Beingpax/VoiceInk.git
+git clone -b free https://github.com/stasmarkin/VoiceInk.git
 cd VoiceInk
 make local
 open ~/Downloads/VoiceInk.app
@@ -31,7 +31,7 @@ Force ad-hoc signing:
 make local LOCAL_CODESIGN_IDENTITY=-
 ```
 
-Local builds do not include iCloud dictionary sync or automatic updates. Ad-hoc builds may require macOS permissions again after rebuilding.
+Local builds do not include iCloud dictionary sync. Ad-hoc builds may require macOS permissions again after rebuilding.
 
 ## Other Commands
 
@@ -40,8 +40,6 @@ Local builds do not include iCloud dictionary sync or automatic updates. Ad-hoc 
 - `make build` — build the standard Debug configuration
 - `make dev` — build and launch `VoiceInk Dev.app`
 - `make run` — launch `~/Downloads/VoiceInk.app`, or the first app found in DerivedData
-- `make release` — create the signed release package
-- `make release-setup` — configure release notarization credentials
 - `make clean` — remove `~/VoiceInk-Dependencies`
 - `make help` — list all commands
 

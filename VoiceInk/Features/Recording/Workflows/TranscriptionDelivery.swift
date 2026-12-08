@@ -101,7 +101,7 @@ final class TranscriptionDelivery {
             return nil
         }
 
-        let commandText = deliverableText(from: text)
+        let commandText = text
         let finishAndSendKey: FinishAndSendKey = item.sendAfterPaste ? FinishAndSendSettings.selectedKey : .none
         SoundManager.shared.playStopSound()
         await actions.dismiss()
@@ -176,7 +176,7 @@ final class TranscriptionDelivery {
 
         guard !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return nil }
 
-        let textToPaste = deliverableText(from: text)
+        let textToPaste = text
         let appendSpace = UserDefaults.standard.bool(forKey: "AppendTrailingSpace")
         let pastedText = textToPaste + (appendSpace ? " " : "")
 
@@ -211,17 +211,5 @@ final class TranscriptionDelivery {
 
         let name = app.localizedName?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         return SessionMetricRecorder.TargetApp(bundleID: bundleID, name: name.isEmpty ? bundleID : name)
-    }
-
-    private func deliverableText(from text: String) -> String {
-        var textToDeliver = text
-        if let restrictionMessage = LicenseViewModel.shared.usageRestrictionMessage {
-            textToDeliver = """
-                \(restrictionMessage)
-                \n\(textToDeliver)
-                """
-        }
-
-        return textToDeliver
     }
 }
