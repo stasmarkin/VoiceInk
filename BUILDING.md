@@ -9,7 +9,7 @@
 ## Local Build
 
 ```bash
-git clone -b free https://github.com/stasmarkin/VoiceInk.git
+git clone -b local https://github.com/stasmarkin/VoiceInk.git
 cd VoiceInk
 make local
 open ~/Downloads/VoiceInk.app
