@@ -147,7 +147,8 @@ private struct MilestoneHand: View {
         let firstMilestone = DashboardHomeDetails.milestone(at: 0)
 
         ZStack(alignment: .bottomTrailing) {
-            ScrollView(.horizontal) {
+            // Swift 6.2 cannot pick between the two ScrollView inits without the explicit argument.
+            ScrollView(.horizontal, showsIndicators: false) {
                 // Not lazy: deck cards sit outside the visible frame.
                 HStack(spacing: metrics.visibleStrip - metrics.cardSize.width) {
                     ForEach(Array(cards.enumerated()), id: \.element.id) { index, card in
@@ -157,11 +158,12 @@ private struct MilestoneHand: View {
                                 let frame = proxy.frame(in: .scrollView(axis: .horizontal))
                                 let viewWidth = proxy.bounds(of: .scrollView(axis: .horizontal))?.width ?? 0
                                 let deck = DeckPlacement(minX: frame.minX, viewWidth: viewWidth)
+                                let hiddenDepth: CGFloat = min(max(deck.depth - HandMetrics.deckLayers, 0), 1)
                                 return content
                                     .scaleEffect(1 - 0.01 * deck.layers)
                                     .rotationEffect(handTilt(midX: frame.midX + deck.offset.width, width: viewWidth), anchor: HandMetrics.pivot)
                                     .offset(deck.offset)
-                                    .opacity(1 - min(max(deck.depth - HandMetrics.deckLayers, 0), 1))
+                                    .opacity(1 - hiddenDepth)
                             }
                     }
                 }
