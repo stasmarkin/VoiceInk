@@ -20,6 +20,8 @@
 
 ---
 
+> **Fork note.** This is a personal fork of [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) (GPL-3.0) with licensing, trial, Sparkle auto-updates, remote announcements and release tooling removed. Build it with `make local` (see [BUILDING.md](BUILDING.md)); update by pulling and rebuilding. The rest of this README is the upstream text.
+
 VoiceInk is a native macOS application that transcribes what you say to text almost instantly. You can find all the information and download the app from [here](https://tryvoiceink.com). 
 
 ![VoiceInk Mac App](https://github.com/user-attachments/assets/12367379-83e7-48a6-b52c-4488a6a04bba)
@@ -95,7 +97,6 @@ If you encounter any issues or have questions, please:
 - [SenseVoice Small](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) by FunAudioLLM / Alibaba - Multilingual model available under the [FunASR Model Open Source License Agreement](https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE)
 
 ### Essential Dependencies
-- [Sparkle](https://github.com/sparkle-project/Sparkle) - Keeping VoiceInk up to date
 - [KeyboardShortcuts](https://github.com/sindresorhus/KeyboardShortcuts) - User-customizable keyboard shortcuts
 - [LaunchAtLogin](https://github.com/sindresorhus/LaunchAtLogin) - Launch at login functionality
 - [MediaRemoteAdapter](https://github.com/ejbills/mediaremote-adapter) - Media playback control during recording
