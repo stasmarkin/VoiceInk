@@ -20,7 +20,7 @@
 
 ---
 
-> **Fork note.** This is a personal fork of [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) (GPL-3.0) with licensing, trial, Sparkle auto-updates, remote announcements and release tooling removed. Build it with `make local` (see [BUILDING.md](BUILDING.md)); update by pulling and rebuilding. The rest of this README is the upstream text.
+> **Fork note.** This is a personal fork of [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) (GPL-3.0) with licensing, trial, Sparkle auto-updates, remote announcements and release tooling removed. Use the `local` branch and build it with `make local` (see [BUILDING.md](BUILDING.md)); update by pulling and rebuilding. The rest of this README is the upstream text.
 
 VoiceInk is a native macOS application that transcribes what you say to text almost instantly. You can find all the information and download the app from [here](https://tryvoiceink.com). 
 
