@@ -170,7 +170,6 @@ enum AppSearchIndex {
             Entry(String(localized: "AI Models"), nil, .models, "transcription model whisper parakeet cloud local ai"),
             Entry(String(localized: "Audio"), nil, .audio, "microphone mic input sound"),
             Entry(String(localized: "Settings"), nil, .settings, "preferences options"),
-            Entry(String(localized: "VoiceInk Pro"), nil, .license, "pro licence license key trial upgrade purchase"),
         ]
     }
 
@@ -198,9 +197,6 @@ enum AppSearchIndex {
             Entry(String(localized: "Live Text Display"), interface, .settings, "live transcript streaming preview realtime", anchor: .liveTextDisplay),
             Entry(String(localized: "Hide Dock Icon"), general, .settings, "menu bar only dock", anchor: .hideDockIcon),
             Entry(String(localized: "Launch at Login"), general, .settings, "startup open login boot", anchor: .launchAtLogin),
-            Entry(String(localized: "Show Announcements"), general, .settings, "news announcements", anchor: .showAnnouncements),
-            Entry(String(localized: "Check for Updates"), general, .settings, "update version upgrade", anchor: .checkForUpdates),
-            Entry(String(localized: "Automatically Check for Updates"), general, .settings, "update version upgrade automatic background", anchor: .automaticUpdates),
             Entry(String(localized: "Reset Onboarding"), general, .settings, "introduction welcome setup", anchor: .resetOnboarding),
             Entry(String(localized: "Export Settings"), backup, .settings, "backup save export", anchor: .exportSettings),
             Entry(String(localized: "Import Settings"), backup, .settings, "backup restore import", anchor: .importSettings),
@@ -283,8 +279,6 @@ enum AppSearchIndex {
     }
 
     private static var other: [Entry] {
-        [
-            Entry(String(localized: "Manage License"), nil, .license, "license licence key activate deactivate"),
-        ]
+        []
     }
 }
