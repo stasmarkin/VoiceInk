@@ -42,7 +42,7 @@ struct OnboardingHeroHeader: View {
     }
 }
 
-/// The Pro page's headline type: heavy, rounded and tight.
+/// Onboarding headline type: heavy, rounded and tight.
 struct OnboardingTitleText: View {
     let title: String
     var size: CGFloat = DisplayFontSize.small
