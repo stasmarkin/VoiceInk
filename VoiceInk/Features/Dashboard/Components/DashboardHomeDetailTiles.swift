@@ -113,7 +113,10 @@ private struct PageFan: View {
         let limit = width / 2 - 10
         for count in stride(from: maximumSheets, to: 1, by: -1) {
             let angle = Double(count - 1) / 2 * step * .pi / 180
-            if reach * sin(angle) + halfSheet * cos(angle) <= limit {
+            // Split so the Swift 6.2 type checker finishes in time.
+            let rise: CGFloat = reach * sin(angle)
+            let spread: CGFloat = halfSheet * cos(angle)
+            if rise + spread <= limit {
                 return count
             }
         }
